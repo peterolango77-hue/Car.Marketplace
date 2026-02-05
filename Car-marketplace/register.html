@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Register</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Cars</a>
+      <a href="privacy.html">Privacy Notice</a>
+      <a href="stlyes.css"
+    </nav>
+  </header>
+
+  <main>
+    <form id="registerForm" class="form-vertical">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" required minlength="6">
+
+      <button type="submit">Register</button>
+    </form>
+    <p id="formMessage"></p>
+  </main>
+</body>
+</html>

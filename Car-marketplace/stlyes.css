@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #615950; /* light brown */
+}
+
+header {
+  background: #4b2e2e; /* dark brown */
+  color: #f5f5dc; /* beige */
+  padding: 1em;
+  text-align: center;
+}
+
+nav a {
+  color: #f5f5dc;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  color: #eaf509; /* gold yellow*/
+}
+
+.card-container, #product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  background: #2b281e; /* light cream */
+  padding: 10px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+input#search {
+  margin: 20px;
+  padding: 10px;
+  width: 80%;
+  border: 2px solid #4b2e2e;
+}
+/* Registration form styling */
+.form-vertical {
+  display: flex;
+  flex-direction: column; /* stack downward */
+  width: 300px;
+  margin: 20px auto;
+  gap: 10px; /* spacing between fields */
+}
+
+.form-vertical label {
+  font-weight: bold;
+  color: #2e4053;
+}
+
+.form-vertical input {
+  padding: 8px;
+  border: 1px solid #4b2e2e;
+  border-radius: 4px;
+}
+
+.form-vertical button {
+  background-color: #4b2e2e;
+  color: #f5f5dc;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.form-vertical button:hover {
+  background-color: #2e4053;
+}
